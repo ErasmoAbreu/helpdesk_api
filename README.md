@@ -1,6 +1,6 @@
 # API RESTful de HelpDesk
 
-> **Nota:** Este projeto foi desenvolvido como parte da avaliação da disciplina de **Desenvolvimento de Software em Nuvem** em um curso de nível superior. O objetivo foi aplicar conceitos de desenvolvimento de APIs seguras, escaláveis e prontas para a nuvem.
+> **Nota:** Este projeto foi desenvolvido como parte da avaliação da disciplina de **Desenvolvimento de Software em Nuvem** no curso de Análise e Desenvolvimento de Sistemas. O objetivo foi aplicar conceitos de desenvolvimento de APIs seguras, escaláveis e prontas para a nuvem.
 
 Esta é uma API RESTful desenvolvida em Java com Spring Boot para um sistema de HelpDesk. O projeto serve como backend para gerenciar chamados de suporte técnico, usuários e autenticação, seguindo as melhores práticas de desenvolvimento de software em nuvem.
 
